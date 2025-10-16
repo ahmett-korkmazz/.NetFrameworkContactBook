@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F38BA0FC-B78F-4427-A405-E7A30E9FE242}|Contact Book\\Contact Book.csproj|c:\\users\\avakoda\\desktop\\mvc\\contact book\\contact book\\views\\list\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F38BA0FC-B78F-4427-A405-E7A30E9FE242}|Contact Book\\Contact Book.csproj|solutionrelative:contact book\\views\\list\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F38BA0FC-B78F-4427-A405-E7A30E9FE242}|Contact Book\\Contact Book.csproj|C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\contact book\\views\\list\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F38BA0FC-B78F-4427-A405-E7A30E9FE242}|Contact Book\\Contact Book.csproj|solutionrelative:contact book\\views\\list\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F38BA0FC-B78F-4427-A405-E7A30E9FE242}|Contact Book\\Contact Book.csproj|C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\contact book\\views\\list\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F38BA0FC-B78F-4427-A405-E7A30E9FE242}|Contact Book\\Contact Book.csproj|solutionrelative:contact book\\views\\list\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F38BA0FC-B78F-4427-A405-E7A30E9FE242}|Contact Book\\Contact Book.csproj|C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\contact book\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F38BA0FC-B78F-4427-A405-E7A30E9FE242}|Contact Book\\Contact Book.csproj|solutionrelative:contact book\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F38BA0FC-B78F-4427-A405-E7A30E9FE242}|Contact Book\\Contact Book.csproj|C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\contact book\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F38BA0FC-B78F-4427-A405-E7A30E9FE242}|Contact Book\\Contact Book.csproj|solutionrelative:contact book\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F38BA0FC-B78F-4427-A405-E7A30E9FE242}|Contact Book\\Contact Book.csproj|C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\contact book\\controllers\\listcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F38BA0FC-B78F-4427-A405-E7A30E9FE242}|Contact Book\\Contact Book.csproj|solutionrelative:contact book\\controllers\\listcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\Contact Book\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Contact Book\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\Contact Book\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Contact Book\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAwwCQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-12T20:41:31.237Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{be4d7042-ba3f-11d2-840e-00c04f9902c1}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\Contact Book\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Contact Book\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\Contact Book\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Contact Book\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T11:37:35.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\Contact Book\\Views\\List\\Details.cshtml",
+              "RelativeDocumentMoniker": "Contact Book\\Views\\List\\Details.cshtml",
+              "ToolTip": "C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\Contact Book\\Views\\List\\Details.cshtml",
+              "RelativeToolTip": "Contact Book\\Views\\List\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T11:32:17.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\Contact Book\\Views\\List\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Contact Book\\Views\\List\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\Contact Book\\Views\\List\\Edit.cshtml",
+              "RelativeToolTip": "Contact Book\\Views\\List\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T09:34:59.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\Contact Book\\Views\\List\\Index.cshtml",
+              "RelativeDocumentMoniker": "Contact Book\\Views\\List\\Index.cshtml",
+              "ToolTip": "C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\Contact Book\\Views\\List\\Index.cshtml",
+              "RelativeToolTip": "Contact Book\\Views\\List\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-13T09:23:51.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ListController.cs",
+              "DocumentMoniker": "C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\Contact Book\\Controllers\\ListController.cs",
+              "RelativeDocumentMoniker": "Contact Book\\Controllers\\ListController.cs",
+              "ToolTip": "C:\\Users\\AVAKODA\\Desktop\\MVC\\Contact Book\\Contact Book\\Controllers\\ListController.cs",
+              "RelativeToolTip": "Contact Book\\Controllers\\ListController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAADsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-12T20:40:09.556Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

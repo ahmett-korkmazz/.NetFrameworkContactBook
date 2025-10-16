@@ -1,0 +1,68 @@
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\Contact Book.dll.config
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\Contact Book.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\Contact Book.pdb
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\csc.exe
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\csc.exe.config
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\csc.rsp
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\csi.exe
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\csi.exe.config
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\csi.rsp
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\vbc.exe
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\vbc.exe.config
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\vbc.rsp
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\VBCSCompiler.exe
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\Antlr3.Runtime.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\Newtonsoft.Json.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\System.Web.Helpers.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\System.Web.Mvc.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\System.Web.Optimization.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\System.Web.Razor.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\System.Web.WebPages.Deployment.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\System.Web.WebPages.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\System.Web.WebPages.Razor.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\WebGrease.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\System.Web.Helpers.xml
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\System.Web.Mvc.xml
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\System.Web.Optimization.xml
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\System.Web.Razor.xml
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\System.Web.WebPages.xml
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\System.Web.WebPages.Deployment.xml
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\System.Web.WebPages.Razor.xml
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\Newtonsoft.Json.xml
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\Antlr3.Runtime.pdb
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\obj\Debug\Contact Book.csproj.AssemblyReference.cache
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\obj\Debug\Contact Book.csproj.CoreCompileInputs.cache
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\obj\Debug\Contact .9E339082.Up2Date
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\obj\Debug\Contact Book.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\obj\Debug\Contact Book.pdb
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\Microsoft.Managed.Core.CurrentVersions.targets
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\System.Buffers.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\System.Memory.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\System.Numerics.Vectors.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\EntityFramework.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\EntityFramework.SqlServer.dll
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\EntityFramework.xml
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\bin\EntityFramework.SqlServer.xml
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\obj\Debug\Contact_Book.Migrations.InitialCreate.resources
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\obj\Debug\Contact Book.csproj.GenerateResource.cache
+C:\Users\AVAKODA\Desktop\MVC\Contact Book\Contact Book\obj\Debug\Contact_Book.Migrations.InitialCreate1.resources
